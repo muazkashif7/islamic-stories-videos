@@ -1,0 +1,25 @@
+wide	hype	!In this town, || everybody lies... / ^about literally everything.
+solo:yusuf:lie:med	normal	Uncle Yusuf says he caught a fish this big. / ^It was a sardine.
+wide	normal	The weather guy says it will be sunny. / ^It is pouring rain.
+solo:bilal:lie:close	normal	Bilal says his cat ate his homework. / ^Bilal does not have a cat.
+solo:shopK:lie:med:pop=100% FRESH	normal	The shopkeeper says the bread is fresh. / ^It is from last week.
+duo:kid1:kid2:lie:confused	normal	Even the kids lie about who ate the last cookie.
+wide:air	drama	A whole town... / ^and nobody tells the truth.
+solo:yusuf:lie:close	normal	Uncle Yusuf even lies about his age. / ^He says he is twenty five.
+hero:close	hype	!Except me... || I tell the truth. / ^Every. Single. Time.
+solo:hero:talk:med	hype	Even when it is awkward. / ^Even when it is embarrassing.
+stare	normal	Everyone looks at me like, / ^bro, just lie a little.
+hero:talk	hype	Nah. / ^Because I know where the truth leads.
+sky	story	The Prophet, peace be upon him, said: / ^Truthfulness leads to righteousness, / and righteousness leads to Paradise.
+hero:talk	hype	Paradise! / ^Just for being honest!
+sky:2	story	And he said: / a man keeps on telling the truth / ^until he becomes a truthful person.
+hero:talk	hype	So the more you tell the truth... / ^the more truthful you become!
+hero:talk	drama	So every true word... / ^is building who you are.
+sky	story	But lying leads to wickedness... / and a man may keep on lying / ^until he is written before Allah as a liar.
+hero:confused	drama	Written down... / ^as a liar. / Not worth it.
+solo:yusuf:think:close	normal	So now Uncle Yusuf is thinking about that sardine.
+duo:hero:yusuf:talk:happy	hype	And guess what? / ^He finally admitted it was a sardine!
+group:bilal,kid1,kid2:happy:extras	hype	Bilal admitted he has no cat. / ^The kids admitted who ate the cookie.
+hero:talk	hype	And the whole town? / ^Way less drama.
+hero:talk	normal	Telling the truth might feel hard for a second... / ^but it is worth it forever.
+hero:wave	hype	^Tell the truth, even when it is hard. / And follow for part six!
